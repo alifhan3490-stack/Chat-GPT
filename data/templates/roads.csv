@@ -1,0 +1,1 @@
+road_id,district,block,package_id,road_name,road_code,phase,vertical,sanction_year,work_order_date,length_km_source,length_km_gis,raw_status,normalized_status,connected_habitation_id,geometry_method,source_id,source_record_id,verification_status,verification_notes
