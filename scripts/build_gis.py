@@ -7,7 +7,7 @@ No PMGSY road or bridge features are synthesized by this script.
 """
 from pathlib import Path
 from datetime import datetime, timezone
-import json, zipfile, hashlib, shutil
+import json, zipfile, hashlib
 import pandas as pd
 import geopandas as gpd
 
@@ -82,7 +82,7 @@ def main():
     layer_summaries=[]
     for idx,(name,gdf,source) in enumerate(spatial):
         gdf=normalize_columns(gdf)
-        safe=("pmgsy_"+name.lower().replace(" ","_").replace("-","_"))[: fifty:=48]
+        safe=("pmgsy_"+name.lower().replace(" ","_").replace("-","_"))[:48]
         if not gdf.crs:
             layer_summaries.append({"layer":name,"features":len(gdf),"status":"rejected_missing_crs",
                                     "source":str(source.relative_to(ROOT))})
