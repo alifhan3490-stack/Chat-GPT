@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+*.gpkg-wal
+*.gpkg-shm
+data/raw/**
+!data/raw/.gitkeep
+data/interim/**
+!data/interim/.gitkeep
+exports/**
+!exports/.gitkeep
