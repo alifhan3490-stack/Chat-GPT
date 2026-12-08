@@ -1,7 +1,1 @@
-geopandas>=1.0
-pandas>=2.2
-shapely>=2.0
-pyogrio>=0.9
-simplekml>=1.3
-openpyxl>=3.1
-requests>=2.31
+geopandas>=1.0\npandas>=2.2\nshapely>=2.0\npyogrio>=0.9\nsimplekml>=1.3\nopenpyxl>=3.1\nrequests>=2.31\nfolium>=0.17\n
